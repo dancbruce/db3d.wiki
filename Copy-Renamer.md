@@ -1,1 +1,0 @@
-Tool for copy and renaming selected nodes.
